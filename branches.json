@@ -1,0 +1,602 @@
+[
+  {
+    "name": "1000_mutaxassis",
+    "branch": "Саралаш",
+    "priority": 4,
+    "required": 1
+  },
+  {
+    "name": "1000_ru",
+    "branch": "1000",
+    "priority": 2,
+    "required": 1
+  },
+  {
+    "name": "1000_uz",
+    "branch": "1000",
+    "priority": 1,
+    "required": 1
+  },
+  {
+    "name": "1000_Нукус_UZ",
+    "branch": "Нукус 1000",
+    "priority": 2,
+    "required": 1
+  },
+  {
+    "name": "1000_Старший",
+    "branch": "Саралаш",
+    "priority": 4,
+    "required": 1
+  },
+  {
+    "name": "1000_Урганч_UZ",
+    "branch": "Ургенч 1000",
+    "priority": 2,
+    "required": 1
+  },
+  {
+    "name": "1009_RU-Ташкент",
+    "branch": "1009",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "1009_Бригадир_Ташкент",
+    "branch": "1009",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "1009_Ташкент",
+    "branch": "1009",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "1144_ГИС_РУ",
+    "branch": "1170",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "1144_ГИС_УЗ",
+    "branch": "1170",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "1170_IMEI_RU",
+    "branch": "1170",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "1170_IMEI_UZ",
+    "branch": "1170",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "1192_RCU_СС",
+    "branch": "1170",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "1211",
+    "branch": "1000",
+    "priority": 2,
+    "required": 1
+  },
+  {
+    "name": "1211_NUKUS",
+    "branch": "Нукус 1000",
+    "priority": 2,
+    "required": 1
+  },
+  {
+    "name": "1211_URGENCH",
+    "branch": "Ургенч 1000",
+    "priority": 2,
+    "required": 1
+  },
+  {
+    "name": "1211_старший",
+    "branch": "QOGANLA",
+    "priority": 1,
+    "required": 1
+  },
+  {
+    "name": "1242_MYGOV_RU",
+    "branch": "1242",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "1242_MYGOV_UZ",
+    "branch": "1242",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "1242_ONEID_RU",
+    "branch": "1242",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "1242_ONEID_UZ",
+    "branch": "1242",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "1276-Махалла уюшмаси",
+    "branch": "1000",
+    "priority": 3,
+    "required": 1
+  },
+  {
+    "name": "2004705_SUV_RU",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "2004705_SUV_UZ",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "255_OUTGOING",
+    "branch": "QOGANLA",
+    "priority": 1,
+    "required": 1
+  },
+  {
+    "name": "255_outgoing_ccenter_2",
+    "branch": "Прозвонка",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "255_outgoing_ccenter_4",
+    "branch": "Прозвонка",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "255_outgoing_ccenter_6",
+    "branch": "Прозвонка",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "255_outgoing_ccenter_7",
+    "branch": "Прозвонка",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "555000071_Webpolis",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "555002200-ABIS",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "555006999_Сув Инспекцияси",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "555009299",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "712000024_migratsiya",
+    "branch": "1242",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "712000024_migratsiya_ru",
+    "branch": "1242",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "712000382-Xorijdagi migratsiya",
+    "branch": "1093",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "712001108-Госстандарт",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "712001176",
+    "branch": "1093",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "712001757_big_pharm",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "712004012",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "712006902 Qurilish inspeksiya",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "9909111 - Ташкент",
+    "branch": "1009",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Alskom Sugurta_555001105",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Autsors",
+    "branch": "QOGANLA",
+    "priority": 1,
+    "required": 1
+  },
+  {
+    "name": "AvtomobilYollari_2009050",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Bandlik vazirligi_712000600",
+    "branch": "1093",
+    "priority": 5,
+    "required": 1
+  },
+  {
+    "name": "Blanco Bloom_555005800",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Broker Dash_555005404",
+    "branch": "ДОП 1",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "Cansler_1484444",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "Carvon-712000124",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Comfort mebel_555004040",
+    "branch": "ДОП 2",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "Dilmuss_555008888",
+    "branch": "1009",
+    "priority": 7,
+    "required": 0
+  },
+  {
+    "name": "ibr_petroleum2003311_ru",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "ibr_petroleum2003311_uz",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "IMKON_TOP_555007767",
+    "branch": "ДОП 1",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "IT park 712001699 ang",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "IT park 712001699 ru",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "IT park712001699 uz",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Kafil sugurta 712000414",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "konstik_2004014",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "La Baguette_555002006",
+    "branch": "ДОП 1",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "Lets Trip 555000097",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "Mariolivagroup 555008081",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "Meros_712000118",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "Mezon Eshiklari_715007030",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "min_sv_ru",
+    "branch": "1170",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "min_sv_uz",
+    "branch": "1170",
+    "priority": 8,
+    "required": 1
+  },
+  {
+    "name": "MVD_UZ",
+    "branch": "1000",
+    "priority": 4,
+    "required": 0
+  },
+  {
+    "name": "Neotouch_555008866",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "Olicastello_555003033",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "OUT_hr_prozvonka",
+    "branch": "Прозвонка",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "PC Market-712000431",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "plazmalab",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Sale",
+    "branch": "Uztelecom",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "Sale 2",
+    "branch": "Uztelecom",
+    "priority": 9,
+    "required": 1
+  },
+  {
+    "name": "samokat",
+    "branch": "1242 Техник",
+    "priority": 10,
+    "required": 1
+  },
+  {
+    "name": "Solar Nature_712006535",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "sslab_2088686",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "SUV OBYEKTLARINI EKSPLUATATSI-712000548",
+    "branch": "ДОП 2",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "Telecom charge-712002346",
+    "branch": "1242",
+    "priority": 11,
+    "required": 0
+  },
+  {
+    "name": "Toshkent Xalqaro Investitsiya Forumi",
+    "branch": "ДОП 1",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "turizm_1163",
+    "branch": "1170",
+    "priority": 13,
+    "required": 1
+  },
+  {
+    "name": "turizm_EN",
+    "branch": "1170",
+    "priority": 15,
+    "required": 0
+  },
+  {
+    "name": "UT_REMONT_REG",
+    "branch": "1009",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "UZ-1009_Ташкент",
+    "branch": "1009",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "VIA KIOSK_555000231",
+    "branch": "1170",
+    "priority": 7,
+    "required": 1
+  },
+  {
+    "name": "virent_samokat_2000373",
+    "branch": "1242",
+    "priority": 11,
+    "required": 0
+  },
+  {
+    "name": "Xalq sugurta_555007171",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "yoou_share2000316",
+    "branch": "1242",
+    "priority": 11,
+    "required": 0
+  },
+  {
+    "name": "Аджастер-712000486",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Бандлик межнар-712007611",
+    "branch": "1093",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Инвестициялар саноат ва савдо вазирлиги",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Миграция_ру_1282",
+    "branch": "1093",
+    "priority": 5,
+    "required": 1
+  },
+  {
+    "name": "Миграция_ру_712000061",
+    "branch": "1093",
+    "priority": 5,
+    "required": 1
+  },
+  {
+    "name": "Миграция_уз_1282",
+    "branch": "1093",
+    "priority": 5,
+    "required": 1
+  },
+  {
+    "name": "Миграция_уз_712000061",
+    "branch": "1093",
+    "priority": 5,
+    "required": 1
+  },
+  {
+    "name": "Савдони ривожлантириш компанияси 712001232",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Тадбиркорлик ривожлантириш компанияси 712000557",
+    "branch": "ДОП 1",
+    "priority": 6,
+    "required": 1
+  },
+  {
+    "name": "Фукаро авиация агентлиги 712000765",
+    "branch": "ДОП 2",
+    "priority": 6,
+    "required": 1
+  }
+]
